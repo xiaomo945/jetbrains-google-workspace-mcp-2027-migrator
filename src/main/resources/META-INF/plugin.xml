@@ -1,0 +1,73 @@
+<idea-plugin>
+    <id>com.tryouraitools.google-workspace-mcp-2027-migrator</id>
+    <name>Google Workspace MCP 2027 Migrator</name>
+    <version>1.0.0</version>
+    <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/kit/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=gws_mcp_2027_jb">Flying Hippo Tech</vendor>
+
+    <description><![CDATA[
+        <p><b>Prepare AI agents for Google's Feb 1, 2027 Workspace AI Tools Addendum directly inside JetBrains IDEs with 100% local zero-upload static scanning.</b></p>
+        <p><b>Company card friendly:</b> Instant PDF/VAT receipt via Creem for 60-second expense reimbursement.</p>
+
+        <h3>Free Local Feb 1, 2027 Cutoff Scanner &amp; Scaffold ($0)</h3>
+        <ul>
+            <li><b>Direct REST Endpoint Detection</b>: catches <code>gmail.googleapis.com</code>, <code>docs.googleapis.com</code>, <code>sheets.googleapis.com</code>, and <code>googleapis.com/drive/v3</code> or <code>calendar/v3</code> calls inside AI agents.</li>
+            <li><b>Legacy SDK &amp; Broad OAuth Scope Checks</b>: flags <code>google.gmail()</code>, <code>discovery.build('drive')</code>, <code>mail.google.com</code>, and full <code>auth/drive</code> scopes violating least-privilege MCP boundaries.</li>
+            <li><b>30-Day Derived-Data Vector TTL Guard</b>: flags Pinecone, Qdrant, Weaviate, Chroma, pgvector, and Vectorize pipelines touching Workspace data without a <code>&lt;= 30d</code> (<code>2592000s</code>) TTL cap.</li>
+            <li><b>1-Click Migration Scaffold &amp; SARIF 2.1.0 Export</b>: writes <code>.gws-mcp-migration/google-workspace-mcp-scaffold.json</code>, <code>migration-audit-report.md</code>, and <code>migration-audit.sarif.json</code> locally.</li>
+        </ul>
+
+        <h3>Optional Compliance &amp; MCP Packs (Creem)</h3>
+        <ul>
+            <li><b>2027 Compliance Starter Pack ($9 one-time)</b>: quick-start templates and migration checklists.</li>
+            <li><b>30-Day MCP Guard Starter Pass ($9 one-time, no auto-renew)</b>: 1,000 live hosted MCP checks.</li>
+            <li><b>Starter ($19/mo) / Annual Pro ($49/yr)</b>: team MCP security and migration automation.</li>
+        </ul>
+
+        <p><a href="https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX">Compliance Pack ($9)</a> |
+           <a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">30d MCP Pass ($9)</a> |
+           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter ($19/mo)</a> |
+           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a></p>
+        <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <ul>
+            <li>Initial JetBrains Marketplace release matching Open VSX v1.0.1 ruleset for the Feb 1, 2027 Google Workspace AI Tools Addendum.</li>
+            <li>Includes 100% local zero-upload scanning, Google Workspace MCP JSON scaffold export, SARIF 2.1.0 export, and 60s Manager Expense Note.</li>
+        </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="GWS MCP 2027"
+                    anchor="right"
+                    factoryClass="com.tryouraitools.gwsmcp.GwsMcpToolWindowFactory"/>
+        <notificationGroup id="GWS MCP 2027" displayType="BALLOON"/>
+    </extensions>
+
+    <actions>
+        <group id="com.tryouraitools.gwsmcp.ToolsGroup"
+               text="Google Workspace MCP 2027 Migrator"
+               description="Zero-upload scanner for the Feb 1, 2027 Google Workspace AI Tools Addendum"
+               popup="true">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <action id="com.tryouraitools.gwsmcp.ScanWorkspace"
+                    class="com.tryouraitools.gwsmcp.ScanWorkspaceAction"
+                    text="Audit Workspace (Feb 1, 2027 Cutoff)"
+                    description="Zero-upload scan for deprecated REST APIs, broad OAuth scopes, and missing 30d vector TTLs"/>
+            <action id="com.tryouraitools.gwsmcp.ExportScaffold"
+                    class="com.tryouraitools.gwsmcp.ExportScaffoldAction"
+                    text="Export MCP Scaffold, Report &amp; SARIF 2.1.0"
+                    description="Write .gws-mcp-migration/google-workspace-mcp-scaffold.json, migration-audit-report.md, and SARIF"/>
+            <action id="com.tryouraitools.gwsmcp.OpenToolkit"
+                    class="com.tryouraitools.gwsmcp.OpenToolkitAction"
+                    text="Open 2027 Compliance &amp; MCP Toolkit"
+                    description="Open tryouraitools.com/kit/ in browser"/>
+            <action id="com.tryouraitools.gwsmcp.CopyExpenseNote"
+                    class="com.tryouraitools.gwsmcp.CopyExpenseNoteAction"
+                    text="Copy 60s Manager Expense Note (PDF/VAT Receipt)"
+                    description="Copy company-card reimbursement note with Creem PDF/VAT invoice links"/>
+        </group>
+    </actions>
+</idea-plugin>
