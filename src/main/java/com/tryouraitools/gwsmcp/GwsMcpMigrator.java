@@ -20,8 +20,8 @@ public final class GwsMcpMigrator {
     public static final String TOOLKIT_URL = "https://tryouraitools.com/kit/?utm_source=jetbrains&utm_medium=marketplace&utm_campaign=gws_mcp_2027_jb";
     public static final String COMPLIANCE_PACK_9_URL = "https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX";
     public static final String MCP_PASS_9_URL = "https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx";
-    public static final String STARTER_19_URL = "https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1";
-    public static final String ANNUAL_49_URL = "https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv";
+    public static final String TEAM_PASS_49_URL = "https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce";
+    public static final String CLAIM_URL = "https://secops-api.tryouraitools.com/claim";
 
     public static final String MANAGER_EXPENSE_NOTE =
             "Subject: Expense Reimbursement - Google Workspace MCP 2027 Migration Pack ($9-$49)\n\n" +
@@ -29,8 +29,8 @@ public final class GwsMcpMigrator {
             "I am using Google Workspace MCP 2027 Migrator in our JetBrains IDE to prepare AI agents for Google's Feb 1, 2027 Workspace AI Tools Addendum:\n" +
             "- 2027 Compliance Starter Pack ($9 one-time): " + COMPLIANCE_PACK_9_URL + "\n" +
             "- 30-Day MCP Guard Starter Pass ($9 one-time, no auto-renew): " + MCP_PASS_9_URL + "\n" +
-            "- Starter ($19/mo): " + STARTER_19_URL + "\n" +
-            "- Annual Pro ($49/yr): " + ANNUAL_49_URL + "\n\n" +
+            "- 90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls, zero auto-renew): " + TEAM_PASS_49_URL + "\n" +
+            "- Key Claim & mcp.json: " + CLAIM_URL + "\n\n" +
             "Creem issues an instant PDF tax/VAT receipt at checkout for accounting.\n" +
             "Best regards,";
 
@@ -240,8 +240,8 @@ public final class GwsMcpMigrator {
         sb.append("\n---\n");
         sb.append("- **2027 Compliance Starter Pack ($9 via Creem)**: ").append(COMPLIANCE_PACK_9_URL).append("\n");
         sb.append("- **30-Day MCP Guard Starter Pass ($9 via Creem, no auto-renew)**: ").append(MCP_PASS_9_URL).append("\n");
-        sb.append("- **Starter ($19/mo)**: ").append(STARTER_19_URL).append("\n");
-        sb.append("- **Annual Pro ($49/yr)**: ").append(ANNUAL_49_URL).append("\n");
+        sb.append("- **90-Day Team Pass ($49 one-time, up to 5 devs, 15,000 calls, zero auto-renew)**: ").append(TEAM_PASS_49_URL).append("\n");
+        sb.append("- **Key Claim & mcp.json**: ").append(CLAIM_URL).append("\n");
         sb.append("- **Full 2027 Compliance Toolkit Catalog**: ").append(TOOLKIT_URL).append("\n");
         return sb.toString();
     }

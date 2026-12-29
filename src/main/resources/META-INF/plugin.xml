@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.tryouraitools.google-workspace-mcp-2027-migrator</id>
     <name>Google Workspace MCP 2027 Migrator</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor email="support@tryouraitools.com" url="https://tryouraitools.com/kit/?utm_source=jetbrains&amp;utm_medium=marketplace&amp;utm_campaign=gws_mcp_2027_jb">Flying Hippo Tech</vendor>
 
     <description><![CDATA[
@@ -20,18 +20,19 @@
         <ul>
             <li><b>2027 Compliance Starter Pack ($9 one-time)</b>: quick-start templates and migration checklists.</li>
             <li><b>30-Day MCP Guard Starter Pass ($9 one-time, no auto-renew)</b>: 1,000 live hosted MCP checks.</li>
-            <li><b>Starter ($19/mo) / Annual Pro ($49/yr)</b>: team MCP security and migration automation.</li>
+            <li><b>90-Day Team Pass ($49 one-time, zero auto-renew)</b>: up to 5 devs, 15,000 live checks across 5 gateways.</li>
+            <li><b>Key Claim &amp; mcp.json</b>: activate via <a href="https://secops-api.tryouraitools.com/claim">secops-api.tryouraitools.com/claim</a>.</li>
         </ul>
 
         <p><a href="https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX">Compliance Pack ($9)</a> |
-           <a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">30d MCP Pass ($9)</a> |
-           <a href="https://www.creem.io/product/prod_6NCTbAQpNbz0gJk1asA9P1">Starter ($19/mo)</a> |
-           <a href="https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv">Annual Pro ($49/yr)</a></p>
+           <a href="https://www.creem.io/product/prod_34dKCEf27Tx4xWTisGufUx">30d Solo Pass ($9)</a> |
+           <a href="https://www.creem.io/product/prod_1CENIyBiLdpYRZkObnGTce">90d Team Pass ($49, 5 devs)</a></p>
         <p><a href="https://tryouraitools.com/privacy">Privacy Policy</a></p>
     ]]></description>
 
     <change-notes><![CDATA[
         <ul>
+            <li><b>v1.0.1</b>: Aligned pricing metadata to $9 one-time 30d Solo Pass and $49 one-time 90d Team Pass (up to 5 devs, 15,000 calls, zero auto-renew, shared across 5 gateways); removed superseded recurring listings.</li>
             <li>Initial JetBrains Marketplace release matching Open VSX v1.0.1 ruleset for the Feb 1, 2027 Google Workspace AI Tools Addendum.</li>
             <li>Includes 100% local zero-upload scanning, Google Workspace MCP JSON scaffold export, SARIF 2.1.0 export, and 60s Manager Expense Note.</li>
         </ul>
